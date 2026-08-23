@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f5f7;
+  color: #222;
+}
+
+nav {
+  background: #1e1e2f !important;
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav button {
+  background: #e63946;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+h2 {
+  color: #1e1e2f;
+}
+
+input, select {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: #4f46e5;
+}
+
+button {
+  background: #4f46e5;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+button:hover {
+  background: #4338ca;
+}
+
+table {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  border: none !important;
+}
+
+th {
+  background: #1e1e2f;
+  color: #fff;
+  padding: 12px !important;
+  text-align: left;
+}
+
+td {
+  padding: 10px 12px !important;
+  border-bottom: 1px solid #eee !important;
+  border-left: none !important;
+  border-right: none !important;
+}
+
+tr:hover td {
+  background: #f9f9ff;
+}
+
+form {
+  background: #fff;
+  border-radius: 8px !important;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+/* dashboard summary cards */
+div[style*="border: 1px solid #ccc"] {
+  background: #fff !important;
+  border: none !important;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
